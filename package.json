@@ -1,0 +1,30 @@
+{
+  "name": "vscode-slot-machine",
+  "displayName": "VSCode Slot Machine",
+  "description": "A simple slot machine game that runs inside VS Code as a Webview extension.",
+  "version": "1.0.0",
+  "publisher": "jluo117",
+  "engines": {
+    "vscode": "^1.50.0"
+  },
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onCommand:slotMachine.start"
+  ],
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "slotMachine.start",
+        "title": "Play Slot Machine"
+      }
+    ]
+  },
+  "categories": ["Other"],
+  "devDependencies": {
+    "vsce": "^2.2.0"
+  }
+}
